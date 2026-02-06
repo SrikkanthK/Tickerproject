@@ -1,0 +1,83 @@
+[
+  {
+    "ticker": "AAPL",
+    "company": "Apple Inc",
+    "price": 185.4,
+    "change_percent": 1.2,
+    "volume": 78000000,
+    "history": [170,172,175,178,176,179,182,180,183,185]
+  },
+  {
+    "ticker": "MSFT",
+    "company": "Microsoft",
+    "price": 412.3,
+    "change_percent": 0.8,
+    "volume": 45000000,
+    "history": [380,385,390,395,400,405,407,410,412,412]
+  },
+  {
+    "ticker": "GOOGL",
+    "company": "Alphabet Inc",
+    "price": 152.6,
+    "change_percent": 1.0,
+    "volume": 29000000,
+    "history": [140,142,145,147,146,148,150,151,152,153]
+  },
+  {
+    "ticker": "AMZN",
+    "company": "Amazon.com Inc",
+    "price": 178.9,
+    "change_percent": 0.6,
+    "volume": 51000000,
+    "history": [165,167,169,170,172,174,176,177,178,179]
+  },
+  {
+    "ticker": "META",
+    "company": "Meta Platforms",
+    "price": 488.2,
+    "change_percent": 1.5,
+    "volume": 34000000,
+    "history": [450,455,460,465,470,475,480,482,485,488]
+  },
+  {
+    "ticker": "NVDA",
+    "company": "NVIDIA Corp",
+    "price": 720.5,
+    "change_percent": 2.3,
+    "volume": 62000000,
+    "history": [650,660,670,680,690,700,705,710,715,720]
+  },
+  {
+    "ticker": "TSLA",
+    "company": "Tesla Inc",
+    "price": 245.7,
+    "change_percent": -0.4,
+    "volume": 98000000,
+    "history": [260,258,255,252,250,248,247,246,245,245]
+  },
+  {
+    "ticker": "NFLX",
+    "company": "Netflix Inc",
+    "price": 612.1,
+    "change_percent": 0.9,
+    "volume": 18000000,
+    "history": [580,585,590,595,600,605,608,610,612,613]
+  },
+  {
+    "ticker": "ORCL",
+    "company": "Oracle Corp",
+    "price": 132.4,
+    "change_percent": 0.7,
+    "volume": 21000000,
+    "history": [120,122,124,126,128,129,130,131,132,132]
+  },
+  {
+    "ticker": "INTC",
+    "company": "Intel Corp",
+    "price": 43.8,
+    "change_percent": 0.5,
+    "volume": 37000000,
+    "history": [40,41,41.5,42,42.5,43,43.2,43.4,43.6,43.8]
+  }
+]
+
